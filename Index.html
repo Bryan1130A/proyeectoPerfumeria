@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/src/css/estilos.css">
+
+  <title>magestic esence | Inicio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.4.0/uicons-bold-rounded/css/uicons-bold-rounded.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-[#eaf6fb] text-slate-900">
+
+  <header class="relative bg-red">
+    <div
+      class="relative isolate flex items-center gap-x-6 overflow-hidden bg-[#8B1D1D] px-6 py-2.5 after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-white/10 sm:px-3.5 sm:before:flex-1">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <p class="text-sm/6 text-gray-100">
+          <strong class="font-semibold">magestic esence</strong>
+          <svg viewBox="0 0 2 2" aria-hidden="true" class="mx-2 inline size-0.5 fill-current">
+            <circle r="1" cx="1" cy="1" />
+          </svg>
+          Elegancia en cada gota: fragancias que hablan por ti.
+        </p>
+      </div>
+
+      <div class="flex flex-1 justify-end">
+        <button type="button" class="-m-3 p-3 hover:opacity-90 transition">
+          <span class="sr-only">Cerrar</span>
+          <svg viewBox="0 0 20 20" fill="currentColor" class="size-5 text-gray-100">
+            <path
+              d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav aria-label="Top" class="w-full border-y-2 border-black bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="border-b border-gray-200">
+          <div class="flex h-16 items-center">
+
+            <div class="flex">
+              <a href="index.html" class="flex items-center gap-2 hover:opacity-90 transition">
+                <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9f4.svg" class="h-7"
+                  alt="Icono perfume" />
+                <span class="sr-only">magestic esence</span>
+                <span class="text-sm font-semibold text-gray-900 tracking-wide">magestic esence</span>
+              </a>
+            </div>
+
+            <el-popover-group class="group/popover-group hidden lg:ml-8 lg:block lg:self-stretch">
+              <div class="flex h-full space-x-8">
+                <a href="index.html"
+                  class="flex items-center text-sm font-medium text-gray-700 hover:text-[#8B1D1D] transition">Inicio</a>
+                <a href="/src/pages/Nosotros.html"
+                  class="flex items-center text-sm font-medium text-gray-700 hover:text-[#8B1D1D] transition">Nosotros</a>
+                <a href="/src/pages/Productos.html"
+                  class="flex items-center text-sm font-medium text-gray-700 hover:text-[#8B1D1D] transition">Productos</a>
+                <a href="/src/pages/Contacto.html"
+                  class="flex items-center text-sm font-medium text-gray-700 hover:text-[#8B1D1D] transition">Contacto</a>
+              </div>
+            </el-popover-group>
+
+            <div class="ml-auto flex items-center">
+              <div class="flex lg:ml-6">
+                <a href="/src/pages/Productos.html" class="p-2 text-gray-500 hover:text-[#8B1D1D] transition">
+                  <span class="sr-only">Buscar</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="size-6">
+                    <path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Cart -->
+              <div class="ml-4 flow-root lg:ml-6">
+                <a href="/src/pages/Productos.html" class="group -m-2 flex items-center p-2">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    class="size-6 shrink-0 text-gray-500 group-hover:text-[#8B1D1D] transition">
+                    <path
+                      d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="ml-2 text-sm font-medium text-gray-700 group-hover:text-[#8B1D1D] transition">0</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div id="hero-carousel" class="relative isolate overflow-hidden bg-gray-900 py-24 sm:py-32" data-carousel="slide">
+
+    <!-- CARRUSEL-->
+    <div class="absolute inset-0 -z-10" data-carousel-inner>
+      <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+        <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=2400&q=80"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-60" alt="Perfumería elegante 1">
+      </div>
+
+      <div class="hidden duration-700 ease-in-out" data-carousel-item>
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=2400&q=80"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-60" alt="Perfumería elegante 2">
+      </div>
+
+      <div class="hidden duration-700 ease-in-out" data-carousel-item>
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=2400&q=80"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-60" alt="Perfumería elegante 3">
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl lg:mx-0">
+        <h2 class="text-5xl font-semibold tracking-tight text-white sm:text-7xl drop-shadow">
+          magestic esence
+        </h2>
+        <p class="mt-8 text-lg font-medium text-gray-200 sm:text-xl/8">
+          Fragancias exclusivas que elevan tu presencia: frescas, dulces y amaderadas.
+          Elige tu esencia para cada ocasión.
+        </p>
+      </div>
+
+      <div class="mx-auto mt-10 max-w-2xl lg:mx-0 lg:max-w-none">
+        <div
+          class="grid grid-cols-1 gap-x-8 gap-y-6 text-base font-semibold text-white sm:grid-cols-2 md:flex lg:gap-x-10">
+          <a href="/src/pages/Productos.html" class="hover:text-white/80 transition">Ver fragancias <span
+              aria-hidden="true">→</span></a>
+          <a href="/src/pages/Nosotros.html" class="hover:text-white/80 transition">Sobre nosotros <span
+              aria-hidden="true">→</span></a>
+          <a href="/src/pages/Contacto.html" class="hover:text-white/80 transition">Contáctanos <span
+              aria-hidden="true">→</span></a>
+        </div>
+
+        <dl class="mt-16 grid grid-cols-1 gap-8 sm:mt-20 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="flex flex-col-reverse gap-1">
+            <dt class="text-base text-gray-300">Fragancias disponibles</dt>
+            <dd class="text-4xl font-semibold tracking-tight text-white">60+</dd>
+          </div>
+          <div class="flex flex-col-reverse gap-1">
+            <dt class="text-base text-gray-300">Clientes felices</dt>
+            <dd class="text-4xl font-semibold tracking-tight text-white">900+</dd>
+          </div>
+          <div class="flex flex-col-reverse gap-1">
+            <dt class="text-base text-gray-300">Envíos por semana</dt>
+            <dd class="text-4xl font-semibold tracking-tight text-white">150</dd>
+          </div>
+          <div class="flex flex-col-reverse gap-1">
+            <dt class="text-base text-gray-300">Originalidad</dt>
+            <dd class="text-4xl font-semibold tracking-tight text-white">100%</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <main class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap gap-6">
+
+      <div
+        class="bg-neutral-primary-soft block max-w-sm p-6 border-2 border-[#8B1D1D] rounded-base shadow-xs hover:shadow-lg transition">
+        <i class="fi fi-br-sign-out-alt text-[#8B1D1D] text-xl"></i>
+        <a href="#">
+          <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading">Envíos rápidos y seguros</h5>
+        </a>
+        <p class="mb-3 text-body">Recibe tu fragancia favorita con embalaje premium y seguimiento en cada paso.</p>
+        <a href="#" class="inline-flex font-medium items-center text-[#8B1D1D] hover:underline">
+          Ver detalles
+          <svg class="w-4 h-4 ms-2 rtl:rotate-[270deg]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+            height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M18 14v4.833A1.166 1.166 0 0 1 16.833 20H5.167A1.167 1.167 0 0 1 4 18.833V7.167A1.166 1.166 0 0 1 5.167 6h4.618m4.447-2H20v5.768m-7.889 2.121 7.778-7.778" />
+          </svg>
+        </a>
+      </div>
+
+      <div
+        class="bg-neutral-primary-soft block max-w-sm p-6 border-2 border-[#8B1D1D] rounded-base shadow-xs hover:shadow-lg transition">
+        <i class="fi fi-br-chat-arrow-grow text-[#8B1D1D] text-xl"></i>
+        <a href="#">
+          <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading">Fragancias originales</h5>
+        </a>
+        <p class="mb-3 text-body">Selección cuidada, aromas auténticos y calidad garantizada para tu colección.</p>
+        <a href="#" class="inline-flex font-medium items-center text-[#8B1D1D] hover:underline">
+          Conocer más
+          <svg class="w-4 h-4 ms-2 rtl:rotate-[270deg]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+            height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M18 14v4.833A1.166 1.166 0 0 1 16.833 20H5.167A1.167 1.167 0 0 1 4 18.833V7.167A1.166 1.166 0 0 1 5.167 6h4.618m4.447-2H20v5.768m-7.889 2.121 7.778-7.778" />
+          </svg>
+        </a>
+      </div>
+
+      <div
+        class="bg-neutral-primary-soft block max-w-sm p-6 border-2 border-[#8B1D1D] rounded-base shadow-xs hover:shadow-lg transition">
+        <i class="fi fi-br-users text-[#8B1D1D] text-xl"></i>
+        <a href="#">
+          <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading">Asesoría para elegir</h5>
+        </a>
+        <p class="mb-3 text-body">¿Fresco, dulce o amaderado? Te ayudamos a encontrar tu aroma ideal.</p>
+        <a href="#" class="inline-flex font-medium items-center text-[#8B1D1D] hover:underline">
+          Hablar con nosotros
+          <svg class="w-4 h-4 ms-2 rtl:rotate-[270deg]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+            height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M18 14v4.833A1.166 1.166 0 0 1 16.833 20H5.167A1.167 1.167 0 0 1 4 18.833V7.167A1.166 1.166 0 0 1 5.167 6h4.618m4.447-2H20v5.768m-7.889 2.121 7.778-7.778" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <br>
+
+  <p class="text-5xl text-heading text-center font-extrabold tracking-tight">
+    <strong>Lo más cotizado este 2026</strong>
+  </p>
+
+  <br>
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 place-items-center">
+
+    <div
+      class="w-full max-w-sm bg-neutral-primary-soft p-6 border border-default rounded-base shadow-xs hover:shadow-lg transition">
+
+      <a href="#" class="block border-2 border-[#8B1D1D] rounded-base p-2 mb-4">
+        <img class="rounded-base" src="https://c.perfumesclub.com/BlogPFC/1408115106/img-portada.jpg"
+          alt="Perfume ámbar elegante" />
+      </a>
+
+      <div class="border-2 border-[#8B1D1D] rounded-base p-4">
+        <h5 class="text-xl text-heading font-semibold tracking-tight">
+          Ámbar Nocturno — Edición Elegante
+        </h5>
+
+        <p class="mt-4 text-gray-700 leading-relaxed">
+          Una fragancia hecha para personas con glamour y un carácter único.
+        </p>
+      </div>
+
+    </div>
+
+    <div
+      class="w-full max-w-sm bg-neutral-primary-soft p-6 border border-default rounded-base shadow-xs hover:shadow-lg transition">
+
+      <a href="#" class="block border-2 border-[#8B1D1D] rounded-base p-2 mb-4">
+        <img class="rounded-base" src="https://i.pinimg.com/736x/6b/a7/18/6ba718faebd7e67014b644fbad1982f1.jpg"
+          alt="Perfume elegante" />
+      </a>
+
+      <div class="border-2 border-[#8B1D1D] rounded-base p-4">
+        <h5 class="text-xl text-heading font-semibold tracking-tight">
+          Rosa Imperial — Signature
+        </h5>
+
+        <p class="mt-4 text-gray-700 leading-relaxed">
+          Diseñada para destacar elegancia, presencia y sofisticación.
+        </p>
+      </div>
+
+    </div>
+
+    <div
+      class="w-full max-w-sm bg-neutral-primary-soft p-6 border border-default rounded-base shadow-xs hover:shadow-lg transition">
+
+      <a href="#" class="block border-2 border-[#8B1D1D] rounded-base p-2 mb-4">
+        <img class="rounded-base"
+          src="https://th.bing.com/th/id/R.04e06c4b6937e09f8a4027eccb61768c?rik=18kr%2b3%2ftmA3KtA&riu=http%3a%2f%2fbaocaosuyeu.com%2fdata%2fupload%2fnuoc-hoa-kich-duc-cho-nu-1584809378-.jpg&ehk=uwCTY93vO05%2b8izjw0f1qDb32D1NeAxPEkETVUFIC48%3d&risl=&pid=ImgRaw&r=0"
+          alt="Perfume sofisticado" />
+      </a>
+
+      <div class="border-2 border-[#8B1D1D] rounded-base p-4">
+        <h5 class="text-xl text-heading font-semibold tracking-tight">
+          Cedro &amp; Ámbar — Intense
+        </h5>
+
+        <p class="mt-4 text-gray-700 leading-relaxed">
+          Un aroma profundo y elegante que deja huella.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CARDS-->
+  <article
+    class="max-w-5xl mx-auto overflow-hidden rounded-2xl border-2 border-[#8B1D1D] bg-white shadow-lg hover:shadow-2xl transition-all duration-300">
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=1600&q=80"
+        alt="Perfume" class="h-[340px] w-full object-cover border-b-2 border-[#8B1D1D]" />
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent">
+      </div>
+      <span
+        class="absolute left-5 top-5 rounded-md bg-[#8B1D1D] px-3 py-1 text-xs font-semibold tracking-widest text-white">
+        NUEVAS FRAGANCIAS
+      </span>
+    </div>
+
+    <div class="p-6 sm:p-8">
+      <h3 class="text-2xl font-extrabold tracking-tight text-black sm:text-3xl">
+        Dolce&amp;Gabbana Velvet Crystal Smoke
+      </h3>
+
+      <p class="mt-4 max-w-3xl text-sm leading-6 text-gray-700 sm:text-base">
+        Creada por la perfumista Aliénor Massenet, esta fragancia mineral y especiada explora la dualidad del incienso y
+        el anís
+        estrellado, rindiendo homenaje al misticismo y la elegancia atemporal.
+      </p>
+
+      <div class="mt-7 flex items-center gap-3">
+        <img class="h-10 w-10 rounded-full object-cover border border-[#8B1D1D]"
+          src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80"
+          alt="Autor" />
+        <div class="leading-tight">
+          <p class="text-sm font-semibold text-black">Sandra Raičević Petrović</p>
+          <p class="text-xs text-gray-500">19 hours ago</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <br>
+
+  <article
+    class="max-w-5xl mx-auto overflow-hidden rounded-2xl border-2 border-[#8B1D1D] bg-white shadow-lg hover:shadow-2xl transition-all duration-300">
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1600&q=80"
+        alt="Perfume elegante" class="h-[340px] w-full object-cover border-b-2 border-[#8B1D1D]" />
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent">
+      </div>
+      <span
+        class="absolute left-5 top-5 rounded-md bg-[#8B1D1D] px-3 py-1 text-xs font-semibold tracking-widest text-white">
+        DESTACADO
+      </span>
+    </div>
+
+    <div class="p-6 sm:p-8">
+      <h3 class="text-2xl font-extrabold tracking-tight text-black sm:text-3xl">
+        Majestic Essence — Rosa Imperial
+      </h3>
+
+      <p class="mt-4 max-w-3xl text-sm leading-6 text-gray-700 sm:text-base">
+        Un floral sedoso con rosa aterciopelada y un fondo ambarado que transmite elegancia,
+        sofisticación y una presencia inolvidable.
+      </p>
+
+      <div class="mt-7 flex items-center gap-3">
+        <img class="h-10 w-10 rounded-full object-cover border border-[#8B1D1D]"
+          src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=200&q=80"
+          alt="Autor" />
+        <div class="leading-tight">
+          <p class="text-sm font-semibold text-black">Valentina M.</p>
+          <p class="text-xs text-gray-500">hace 2 días</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <br>
+
+  <article
+    class="max-w-5xl mx-auto overflow-hidden rounded-2xl border-2 border-[#8B1D1D] bg-white shadow-lg hover:shadow-2xl transition-all duration-300">
+    <div class="relative">
+      <img src="https://www.daxinglassbottles.com/wp-content/uploads/2025/02/perfume-packaging-design.webp"
+        alt="Perfume premium" class="h-[340px] w-full object-cover border-b-2 border-[#8B1D1D]" />
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent">
+      </div>
+      <span
+        class="absolute left-5 top-5 rounded-md bg-[#8B1D1D] px-3 py-1 text-xs font-semibold tracking-widest text-white">
+        NUEVA COLECCIÓN
+      </span>
+    </div>
+
+    <div class="p-6 sm:p-8">
+      <h3 class="text-2xl font-extrabold tracking-tight text-black sm:text-3xl">
+        Majestic Essence — Cedro &amp; Ámbar
+      </h3>
+
+      <p class="mt-4 max-w-3xl text-sm leading-6 text-gray-700 sm:text-base">
+        Amaderado profundo con cedro limpio, vainilla suave y un ámbar cálido que dura horas.
+        Diseñado para un estilo sobrio, masculino y elegante.
+      </p>
+
+      <div class="mt-7 flex items-center gap-3">
+        <img class="h-10 w-10 rounded-full object-cover border border-[#8B1D1D]"
+          src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80" alt="Autor" />
+        <div class="leading-tight">
+          <p class="text-sm font-semibold text-black">Diego P.</p>
+          <p class="text-xs text-gray-500">hace 8 horas</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <br>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#dff1f9] mt-16 border-t-2 border-[#8B1D1D]">
+    <div class="w-full max-w-screen-xl mx-auto p-6 md:py-10">
+
+      <div class="sm:flex sm:items-center sm:justify-between">
+
+        <a href="/index.html" class="flex items-center mb-6 sm:mb-0 space-x-3 hover:opacity-90 transition">
+          <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9f4.svg" class="h-8"
+            alt="Icono perfume" />
+          <span class="self-center text-2xl font-semibold tracking-wide text-slate-900">
+            magestic esence
+          </span>
+        </a>
+
+        <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-slate-700 sm:mb-0">
+          <li>
+            <a href="/src/pages/Nosotros.html" class="hover:text-[#8B1D1D] transition me-4 md:me-6">
+              Nosotros
+            </a>
+          </li>
+          <li>
+            <a href="/src/pages/Productos.html" class="hover:text-[#8B1D1D] transition me-4 md:me-6">
+              Productos
+            </a>
+          </li>
+          <li>
+            <a href="/src/pages/Contactanos.html" class="hover:text-[#8B1D1D] transition me-4 md:me-6">
+              Soporte
+            </a>
+          </li>
+          <li>
+            <a href="/src/pages/Contactanos.html" class="hover:text-[#8B1D1D] transition">
+              Contacto
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <hr class="my-6 border-[#8B1D1D]/30 sm:mx-auto lg:my-8" />
+
+      <span class="block text-sm text-slate-600 sm:text-center">
+        © 2026
+        <a href="/index.html" class="hover:text-[#8B1D1D] transition font-medium">
+          magestic esence
+        </a>.
+        Todos los derechos reservados.
+      </span>
+
+    </div>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+
+</html>

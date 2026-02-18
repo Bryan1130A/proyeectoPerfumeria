@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi carrito | magestic esence</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#eaf6fb] text-slate-900">
+
+<header class="bg-[#8B1D1D] text-white px-6 py-4">
+  <h1 class="text-xl font-semibold">🛒 Mi carrito</h1>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 py-10">
+
+  <div id="listaCarrito" class="space-y-6"></div>
+
+  <div class="mt-10 border-t pt-6 flex justify-between items-center">
+    <p class="text-xl font-semibold">
+      Total: <span id="total">$0.00</span>
+    </p>
+
+    <button
+      class="bg-[#8B1D1D] text-white px-6 py-3 rounded-lg hover:opacity-90 transition">
+      Finalizar compra
+    </button>
+  </div>
+
+</main>
+
+<script src="/src/pages/js/vercarrito.js"></script>
+</body>
+</html>
